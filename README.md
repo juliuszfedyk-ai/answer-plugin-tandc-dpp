@@ -114,8 +114,8 @@ purely as a plugin.
 
 ## Notes for contributors
 
-- `go.sum` is intentionally not committed; the `answer build` toolchain resolves
-  and vendors modules. Run `go mod tidy` if you build the Go module standalone.
+- The Go module compiles cleanly against Apache Answer v1.7.x (`go build ./...`
+  and `go vet ./...` pass). `go.sum` is committed for reproducible builds.
 - The current-user id is read from the gin context key `ctxUuidKey` (Answer does
   not export a helper for this from the `plugin` package). If a future Answer
   release changes that key, update `currentUserID` in `router.go`.
