@@ -1,0 +1,8 @@
+plugin:
+  tandc_dpp:
+    backend:
+      info:
+        name:
+          other: 条款与数据隐私
+        description:
+          other: 要求用户同意最新版本的服务条款和数据隐私政策。

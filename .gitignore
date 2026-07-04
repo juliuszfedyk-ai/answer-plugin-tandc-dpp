@@ -1,0 +1,13 @@
+# Node / frontend build
+node_modules/
+dist/
+*.local
+
+# Go
+vendor/
+
+# Editor / OS
+.DS_Store
+.idea/
+.vscode/
+*.log

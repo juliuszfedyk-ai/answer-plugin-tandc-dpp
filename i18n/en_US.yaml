@@ -1,0 +1,8 @@
+plugin:
+  tandc_dpp:
+    backend:
+      info:
+        name:
+          other: Terms & Data Privacy
+        description:
+          other: Require users to agree to the latest Terms and Conditions and Data Privacy Policy.

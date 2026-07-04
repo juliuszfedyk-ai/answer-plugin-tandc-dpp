@@ -1,0 +1,9 @@
+# Apache Answer plugin metadata.
+# `type` and `route` are consumed by the frontend plugin loader; the backend
+# reads slug_name / author / version / link.
+slug_name: tandc_dpp
+type: route
+route: legal-admin
+version: 0.1.0
+author: juliuszfedyk
+link: https://github.com/juliuszfedyk-ai/answer-plugin-tandc-dpp
